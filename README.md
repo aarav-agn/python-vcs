@@ -18,3 +18,18 @@ Everything is stored locally in `.myvcs/` — no external database.
 1. Initialize repository
 ```bash
 python3 vcs.py init
+2. Add files
+python3 vcs.py add README.md
+python3 vcs.py add src/
+
+3. Commit with message (Git-style)
+python3 vcs.py commit -m "Initial commit"
+
+4. View status
+python3 vcs.py status
+
+5. View commit log
+python3 vcs.py log
+
+6. Checkout commit
+python3 vcs.py checkout <commit-id>
